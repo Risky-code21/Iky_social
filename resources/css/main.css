@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Montserrat:wght@700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  /* TODO Font size style */
+  /* ! Major third, menggunakan skala 1,25 di setiap perkembangan ukuran font */
+  --font-size-heading-1: 3.052rem;
+  --font-size-heading-2: 2.441rem;
+  --font-size-heading-3: 1.953rem;
+  --font-size-heading-4: 1.563rem;
+  --font-size-lead: 1.25rem; /* Ukuran body text yang lebih besar*/
+  --font-size-base: 1rem; /* Ukuran body text normal */
+  /* 
+    ! Penting !!
+    ! Untuk ukuran font yang biasanya digunakan untuk meta data, kita akan gunakan ukuran font dari tailwind, sebagai berikut : 
+    font caption : font-sm
+    font tiny : font-xs -> ukuran caption yang lebih kecil
+  */
+
+  /* TODO Icon size style */
+  --icon-size-sm: 1rem;
+  --icon-size-md: 1.25rem;
+  --icon-size-lg: 1.5rem;
+  --icon-size-xl: 2rem;
+  --logo-size: 3rem;
+}
+
+@theme {
+/* 1. BRAND ACTION COLOR (Tombol Utama / Active State) */
+  --color-primary: #111111;
+  /* Hitam tinta (bukan #000000 biar tidak mati) */
+  --color-primary-hover: #2a2a2a;
+  /* Sedikit lebih terang saat di-hover */
+  --color-on-primary: #ffffff;
+  /* Teks di atas tombol primary */
+
+  /* 2. SURFACES (Latar Belakang) */
+  --bg-body: #ffffff;
+  /* Background Halaman */
+  --bg-surface: #f8fafc;
+  /* Background Card / Input (Slate-50) */
+  --bg-surface-hover: #f1f5f9;
+  /* Efek saat card di-hover */
+
+  /* 3. BORDERS (Garis Tipis) */
+  --border-subtle: #e2e8f0;
+  /* Garis pemisah halus (Slate-200) */
+  --border-focus: #94a3b8;
+  /* Garis saat input diklik (Slate-400) */
+
+  /* 4. TYPOGRAPHY (Hierarki) */
+  --text-main: #0f172a;
+  /* Judul & Konten Utama (Slate-900) */
+  --text-body: #334155;
+  /* Paragraf panjang (Slate-700) - Lebih lunak */
+  --text-muted: #64748b;
+  /* Meta data / Caption (Slate-500) */
+  --text-placeholder: #94a3b8;
+  /* Teks placeholder input */
+
+  --font-heading: "Montserrat", sans-serif;
+  --font-paragraph: "Inter", sans-serif;
+
+  --radius-custom-xxs: 0.25rem;
+  --radius-custom-xs: 0.5rem;
+  --radius-custom-sm: 0.75rem;
+  --radius-custom-md: 1rem;
+  --radius-custom-lg: 1.5rem;
+  --radius-custom-xl: 2rem;
+  --radius-custom-2xl: 3rem;
+}
+
+@layer base {
+
+  h1 {
+    /* @apply font-heading text-dark-primary mb-[var(--spacing-md)] text-9xl; */
+  }
+  /* h1, h2, h3, h4, h5, h6 {
+    @apply font-heading text-dark-primary mb-[var(--spacing-md)];
+  }
+  h1 { font-size: var(--font-size-heading-1); }
+  h2 { font-size: var(--font-size-heading-2); }
+  h3 { font-size: var(--font-size-heading-3); }
+  h4 { font-size: var(--font-size-heading-4); }
+  h5 { font-size: var(--font-size-heading-5); }
+  h6 { font-size: var(--font-size-heading-6); }
+
+  p,label,span {
+    @apply font-paragraph text-base leading-relaxed text-dark-primary mb-[var(--spacing-md)];
+    font-size: var(--font-size-base) !important;
+  }
+
+  a {
+    @apply font-paragraph text-dark-primary no-underline transition-colors duration-200 ease-in-out;
+    font-size: var(--font-size-base) !important;
+  }
+  a:hover {
+    @apply text-blue-600;
+  }
+
+  button {
+    @apply font-paragraph rounded-md transition-colors duration-200 ease-in-out font-semibold px-[var(--spacing-md)] py-[var(--spacing-xs)] cursor-pointer;
+    font-size: var(--font-size-base) !important;
+  }
+
+  input, textarea {
+    @apply w-full font-paragraph border border-dark-secondary bg-light-secondary rounded-md transition-all duration-200 ease-in-out px-[var(--spacing-sm)] py-[var(--spacing-xs)];
+    font-size: var(--font-size-base) !important;
+  }
+ input:focus, textarea:focus {
+  @apply bg-light-primary outline-blue-500 dark:bg-dark-primary dark:outline-blue-500;
+ } */
+
+}
+
+@layer components {
+  .btn-common {
+  }
+
+  .alert-danger-common {
+  }
+
+  .alert-warn-common {
+  }
+
+  .alert-success-common {
+  }
+}
